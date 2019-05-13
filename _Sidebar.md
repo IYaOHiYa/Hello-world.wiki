@@ -1,4 +1,4 @@
-[Tutorial](www.yahoo.com.tw)
+[Tutorial](http://www.yahoo.com.tw)
 
 ***
 * How to XXX
